@@ -1,0 +1,31 @@
+{
+  "institutions": {
+    "I01": "Institute of Physics",
+    "I02": "Department of Astronomy",
+    "I03": "National Research Laboratory"
+  },
+
+  "authors": [
+    {
+      "first name": "Alice Marie",
+      "last name": "Smith",
+      "display name": "A.~Smith",
+      "affiliation": ["I01"],
+      "email": "alice.ms@mail.com"
+    },
+    {
+      "first name": "Jones",
+      "last name": "Robert",
+      "display name": "J.~Robert",
+      "affiliation": ["I01", "I02"],
+      "email": "bobjones@mail.com"
+    },
+    {
+      "first name": "Caroline",
+      "last name": "White",
+      "display name": "C.~White",
+      "affiliation": ["I03"],
+      "email": "caroline.white@mail.com"
+    }
+  ]
+}
